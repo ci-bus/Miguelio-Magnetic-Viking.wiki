@@ -6,4 +6,4 @@ El soporte MIDI permite controlar programas de audio, video e instrumentos virtu
 
 El soporte MIDI puede ser desactivado en el archivo rules.mk cambiando `MIDI_ENABLE = yes` por `MIDI_ENABLE = no` y las teclas pueden ser personalizadas desde el código en el archivo `keymaps/default/keymap.c`
 
-Se ha personalizado el funcionamiento de las teclas con notas musicales para enviar valores midi de 64 a 127 dependiendo de lo rápido que se pulsen.
+Se ha personalizado el funcionamiento de las teclas con notas musicales para enviar valores midi de 64 a 127 dependiendo de lo rápido que se presionen.
