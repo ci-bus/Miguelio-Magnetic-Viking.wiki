@@ -1,5 +1,3 @@
-# Soporte Joystick
-
 El soporte para joystick ha sido implementado de forma personalizada para que pueda ser configurado desde VIA en la tercera capa, ya que este no tiene soporte de forma nativa se han utilizado keycodes de teclas comunes.
 
 Se puede activar el modo joystick con las teclas FN + G, esto se puede cambiar desde VIA en la segunda capa.
