@@ -1,5 +1,3 @@
-# Soporte MIDI
-
 El soporte MIDI permite controlar programas de audio, video e instrumentos virtuales, las teclas están configuradas en la cuarta capa.
 
 ![MIDI Layout](https://github.com/ci-bus/Miguelio-Magnetic-Viking/blob/master/documentation/keyboard-layout.jpg?raw=true)
