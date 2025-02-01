@@ -1,6 +1,6 @@
 # Bienvenido a la wiki de Miguelio Magnetic Viking
 
-Este repositorio contiene todos loas archivos QMK y VIA además de la documentación, para descargar el repositorio haz click sobre el botón `Code` y `Descargar ZIP`
+Este repositorio contiene todos los archivos QMK y VIA además de la documentación, para descargar el repositorio haz click sobre el botón `Code` y `Descargar ZIP`
 
 ![Github download code](https://github.com/ci-bus/Miguelio-Magnetic-Viking/blob/master/documentation/download-code.png)
 
