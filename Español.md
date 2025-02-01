@@ -6,7 +6,7 @@ Este repositorio contiene todos los archivos QMK y VIA además de la documentaci
 
 ## Menú Principal
 
-- [Es ‐ Actualizar QMK firmware](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Actualizar-QMK-firmware)
-- [Es ‐ Soporte Joystick](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-Joystick)
-- [Es ‐ Soporte MIDI](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-MIDI)
-- [Es ‐ Montaje gasket O‐ring](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Montaje-gasket-O%E2%80%90ring)
+[Es ‐ Actualizar QMK firmware](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Actualizar-QMK-firmware)
+[Es ‐ Soporte Joystick](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-Joystick)
+[Es ‐ Soporte MIDI](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-MIDI)
+[Es ‐ Montaje gasket O‐ring](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Montaje-gasket-O%E2%80%90ring)
