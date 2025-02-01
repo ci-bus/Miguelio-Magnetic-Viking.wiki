@@ -1,2 +1,12 @@
 # Bienvenido a la wiki de Miguelio Magnetic Viking
 
+Este repositorio contiene todos loas archivos QMK y VIA además de la documentación, para descargar el repositorio haz click sobre el botón `Code` y `Descargar ZIP`
+
+![Github download code](https://github.com/ci-bus/Miguelio-Magnetic-Viking/blob/master/documentation/download-code.png)
+
+## Menú Principal
+
+- [Es ‐ Actualizar QMK firmware](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Actualizar-QMK-firmware)
+- [Es ‐ Soporte Joystick](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-Joystick)
+- [Es ‐ Soporte MIDI](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-MIDI)
+- [Es ‐ Montaje gasket O‐ring](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Montaje-gasket-O%E2%80%90ring)
