@@ -1,6 +1,8 @@
 # [Página Principal Español](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Espa%C3%B1ol)
 > [Actualizar QMK firmware](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Actualizar-QMK-firmware)
 
+> [VIA](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-VIA)
+
 > [Configuración de sensores](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Configuraci%C3%B3n-de-sensores-hall)
 
 > [Soporte Joystick](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-Joystick)
