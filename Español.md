@@ -8,6 +8,10 @@ Este repositorio contiene todos los archivos QMK y VIA además de la documentaci
 
 > [Actualizar QMK firmware](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Actualizar-QMK-firmware)
 
+> [VIA](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-VIA)
+
+> [Configuración de sensores](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Configuraci%C3%B3n-de-sensores-hall)
+
 > [Soporte Joystick](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-Joystick)
 
 > [Soporte MIDI](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-MIDI)
