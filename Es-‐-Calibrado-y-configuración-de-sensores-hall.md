@@ -9,7 +9,7 @@ Es importante calibrar los sensores para que se adapten a los switches, la prime
 3. Pulsa todas las teclas hasta el fondo para detectar las fuerzas magnéticas.
 4. Desactiva `CALIBRATE` para terminar.
 
-Nota: Si el threshold está al 50% pero las teclas se pulsan pasado la mitad del recorrido selecciona una curva de respuesta adecuada para corregirlo.
+Nota: Si el threshold está al 50% pero las teclas se pulsan pasado la mitad del recorrido selecciona una curva de respuesta adecuada para los switches.
 
 ### THRESHOLD
 Permite ajustar en que punto se pulsan las teclas.
