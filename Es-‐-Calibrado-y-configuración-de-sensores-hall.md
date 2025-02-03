@@ -4,10 +4,11 @@ Los sensores son configurables desde VIA
 
 # IMPORTANTE Calibrado
 Es importante calibrar los sensores para que se adapten a los switches, la primera vez que se conecta la PCB por USB esta funcionalidad está activa, sigue los siguientes pasos para completar el calibrado:
-1. Entra en [VIA](https://usevia.app/) y autoriza el dispositivo.
-2. Revisa si `CALIBRATE` está activo, sino, actívalo.
-3. Pulsa todas las teclas hasta el fondo para detectar las fuerzas magnéticas.
-4. Desactiva `CALIBRATE` para terminar.
+1. Conecta el teclado sin pulsar ninguna tecla.
+2. Entra en [VIA](https://usevia.app/) y autoriza el dispositivo.
+3. Revisa si `CALIBRATE` está activo, sino, actívalo.
+4. Pulsa todas las teclas hasta el fondo para detectar las fuerzas magnéticas.
+5. Desactiva `CALIBRATE` para terminar.
 
 Nota: Si el threshold está al 50% pero las teclas se pulsan pasado la mitad del recorrido selecciona una curva de respuesta adecuada para los switches.
 
@@ -23,4 +24,4 @@ Permite ajustar una curva de respuesta, puede ser necesario con switches con ima
 ### CALIBRATE
 Activa el modo calibración.
 
-Adicional desde el menú LAYOUT se pueden resetear todos los keycodes.
+Adicional desde el menú LAYOUT se pueden resetear todos los keycodes, después de resetear los keycodes desconecta del USB el teclado y vualva a conectarlo.
