@@ -6,7 +6,7 @@ This repository contains all the QMK and VIA files and documentation, to downloa
 
 ## Main Menu
 
-> [Upgrade QMK firmware](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Actualizar-QMK-firmware)
+> [Upgrade QMK firmware](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/En-%E2%80%90-Upgrade-QMK-firmware)
 
 > [VIA](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-VIA)
 
