@@ -16,6 +16,6 @@ Para los botones se ha usado desde la tecla F1 a la tecla F12.
 
 La tecla TO(0) vuelve a la capa base desactivando el modo joystick.
 
-Puedes redistribuir desde VIA las teclas mensionadas para configurarlo a su gusto.
+Puedes redistribuir desde VIA las teclas mencionadas para configurarlo a su gusto.
 
-Si desea aumetar el número de botones debe cambiar la variable `JOYSTICK_BUTTON_COUNT` en el archivo `config.h` y añadir los keycodes que se utilizarán en el archivo `mv_main.h` variable `JT_KEYCODES`, por ejemplo: `, KC_F13, KC_F14, KC_F15, KC_F16`, después asigne esos keycodes a las teclas que desee usar desde VIA o en el archivo de keymap.
+Si desea aumentar el número de botones debe cambiar la variable `JOYSTICK_BUTTON_COUNT` en el archivo `config.h` y añadir los keycodes que se utilizarán en el archivo `mv_main.h` variable `JT_KEYCODES`, por ejemplo: `, KC_F13, KC_F14, KC_F15, KC_F16`, después asigne esos keycodes a las teclas que desee usar desde VIA o en el archivo de keymap.
