@@ -10,7 +10,7 @@ This repository contains all the QMK and VIA files and documentation, to downloa
 
 > [VIA](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-VIA)
 
-> [Sensor calibration and configuration](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Calibrado-y-configuraci%C3%B3n-de-sensores-hall)
+> [Sensor calibration and configuration](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/En-%E2%80%90-Calibration-and-configuration-of-hall-sensors)
 
 > [Joystick Support](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-Joystick)
 
