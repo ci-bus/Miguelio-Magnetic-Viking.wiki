@@ -10,10 +10,10 @@ This repository contains all the QMK and VIA files and documentation, to downloa
 
 > [VIA](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-VIA)
 
-> [Calibrado y configuración de sensores](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Calibrado-y-configuraci%C3%B3n-de-sensores-hall)
+> [Sensor calibration and configuration](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Calibrado-y-configuraci%C3%B3n-de-sensores-hall)
 
-> [Soporte Joystick](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-Joystick)
+> [Joystick Support](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-Joystick)
 
-> [Soporte MIDI](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-MIDI)
+> [MIDI support](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-MIDI)
 
-> [Montaje gasket O‐ring](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Montaje-gasket-O%E2%80%90ring)
+> [O-ring gasket assembly](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Montaje-gasket-O%E2%80%90ring)
