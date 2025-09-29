@@ -19,7 +19,7 @@
 
 > [Calibrado y configuración de sensores](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Calibrado-y-configuraci%C3%B3n-de-sensores-hall)
 
-> [Threshold por tecla](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-Joystick)
+> [Threshold por tecla](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Threshold-por-tecla)
 
 > [Soporte Joystick](https://github.com/ci-bus/Miguelio-Magnetic-Viking/wiki/Es-%E2%80%90-Soporte-Joystick)
 
